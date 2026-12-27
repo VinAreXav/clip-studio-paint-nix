@@ -7,6 +7,7 @@
   copyDesktopItems,
   wineWow64Packages,
   winetricks,
+  pkgs,
   ...
 }:
 rec {
