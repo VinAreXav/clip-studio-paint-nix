@@ -83,7 +83,7 @@ rec {
         cp "${iss}" "$WINEPREFIX/drive_c/response.iss"
         wine "C:\setup.exe" /s /f1"C:\response.iss"
 
-		7z e ./programFiles/CSPaint.zip -o ./programFiles/CSPaint/
+		7z e ./programFiles/CSPaint.zip -o./programFiles/CSPaint/
 
 		cp ./programFiles/CSPaint/* "$WINEPREFIX/drive_c/${CSPaint}/"
         mv "$WINEPREFIX/drive_c/${programFiles}" $out
