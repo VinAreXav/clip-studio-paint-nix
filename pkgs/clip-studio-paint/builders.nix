@@ -71,7 +71,7 @@ rec {
     }:
     runCommand "${name}"
       {
-        nativeBuildInputs = [ winePackage ];
+        nativeBuildInputs = [ winePackage pkgs.p7zip ];
       }
       ''
         export WINEPREFIX="$TEMPDIR/wineprefix"
