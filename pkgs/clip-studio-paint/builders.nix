@@ -68,7 +68,8 @@ rec {
       src, # executable file
       iss, # iss file
       programFiles,
-	  CSPaint
+	  CSPaint,
+	  relativeZip
     }:
     runCommand "${name}"
       {
@@ -83,9 +84,9 @@ rec {
         cp "${iss}" "$WINEPREFIX/drive_c/response.iss"
         wine "C:\setup.exe" /s /f1"C:\response.iss"
 
-		7z e ./programFiles/CSPaint.zip -o./programFiles/CSPaint/
+		7z e ${relativeZip}/CSPaint.zip -o${relativeZip}/CSPaint/
 
-		cp ./programFiles/CSPaint/* "$WINEPREFIX/drive_c/${CSPaint}/"
+		cp ${relativeZip}/CSPaint/* "$WINEPREFIX/drive_c/${CSPaint}/"
         mv "$WINEPREFIX/drive_c/${programFiles}" $out
       '';
 

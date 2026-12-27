@@ -37,4 +37,5 @@ buildInstallShield {
 
   programFiles = "Program Files/CELSYS/CLIP STUDIO 1.5";
   CSPaint = "Program Files/CELSYS/CLIP STUDIO 1.5/CLIP STUDIO PAINT";
+  relativeZip = ./programFiles;
 }
